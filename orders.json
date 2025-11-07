@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ord_1762374603541",
+    "items": [
+      {
+        "id": "hoodie-1",
+        "name": "Cozy Zip Hoodie",
+        "price": 69,
+        "image": "/products/prod-2.svg",
+        "quantity": 1
+      },
+      {
+        "id": "shirt-1",
+        "name": "Everyday Tee",
+        "price": 28,
+        "image": "/products/prod-4.svg",
+        "quantity": 1
+      }
+    ],
+    "total": 97,
+    "payment_method": "cod",
+    "provider_response": null,
+    "created_at": "2025-11-05T20:30:03.541Z",
+    "status": "pending"
+  },
+  {
+    "id": "ord_1762375058820",
+    "items": [
+      {
+        "id": "shirt-1::M",
+        "name": "Everyday Tee",
+        "price": 28,
+        "image": "/products/prod-4.svg",
+        "quantity": 1,
+        "variant": "M"
+      }
+    ],
+    "total": 28,
+    "payment_method": "cod",
+    "provider_response": null,
+    "created_at": "2025-11-05T20:37:38.820Z",
+    "status": "pending"
+  }
+]

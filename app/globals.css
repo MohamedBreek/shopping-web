@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Clothing store palette */
+  --brand-900: #0b1220; /* deep/navy */
+  --brand-600: #0f766e; /* teal */
+  --accent-500: #ff6b6b; /* coral */
+  --muted-500: #6b7280;
+  --bg: #f7f6f4; /* warm light */
+  --card: #ffffff;
+  --glass: rgba(255,255,255,0.8);
+  --shadow: 0 14px 40px rgba(11,18,32,0.08);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+/* Force light mode design: no dark overrides to keep a consistent light shopping theme */
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
 
+/* small helpers & base styles */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--brand-900);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 10px 30px rgba(15,118,110,0.12);
+  background: linear-gradient(90deg, var(--brand-600), var(--accent-500));
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid rgba(11,18,32,0.06);
+  background: transparent;
+  color: var(--brand-900);
+}
+
+.card {
+  background: var(--card);
+  box-shadow: var(--shadow);
+  border-radius: 14px;
+}
+
+a.brand {
+  background: linear-gradient(90deg, var(--brand-600), var(--accent-500));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
+}
+
+.muted { color: var(--muted-500); }
+
+.price { color: var(--brand-600); font-weight: 700; }
+

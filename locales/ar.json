@@ -1,0 +1,77 @@
+{
+  "brand": "متجر مودرن",
+  "searchPlaceholder": "ابحث عن المنتجات",
+  "cart": {
+    "title": "سلتك",
+    "empty": "سلتك فارغة.",
+    "close": "إغلاق",
+    "remove": "إزالة",
+    "subtotal": "المجموع الفرعي",
+    "checkout": "الدفع",
+    "clear": "إفراغ",
+    "decreaseQty": "تقليل كمية",
+    "increaseQty": "زيادة كمية"
+  },
+  "product": {
+    "add": "أضف",
+    "adding": "جارٍ الإضافة…",
+    "addToCart": "أضف إلى السلة",
+    "size": "المقاس"
+  },
+  "checkout": {
+    "title": "الدفع",
+    "yourItems": "عناصر الطلب",
+    "paymentMethod": "طريقة الدفع",
+    "stripe": "بطاقة ائتمان / خصم (Stripe)",
+    "paypal": "باي بال",
+    "cod": "الدفع عند الاستلام (نقدًا عند التسليم)",
+    "payWithCard": "ادفع بالبطاقة",
+    "processing": "جارٍ المعالجة...",
+    "placing": "جارٍ إنشاء الطلب...",
+    "stripeError": "خطأ في Stripe",
+    "stripeFailed": "فشل الدفع عبر Stripe",
+    "orderFailed": "فشل إنشاء الطلب",
+    "paypalFailed": "فشل دفع باي بال",
+    "orderRegistrationFailed": "فشل تسجيل الطلب"
+  },
+  "orderSuccess": {
+    "thankYou": "شكرًا لطلبك",
+    "received": "تم استلام طلبك.",
+    "continueShopping": "متابعة التسوق"
+  },
+  "language": {
+    "label": "اللغة",
+    "arabic": "العربية",
+    "hebrew": "العبرية"
+  }
+  ,
+  "hero": {
+    "title": "وصول الموسم الجديد",
+    "subtitle": "ارتقِ بخزانتك بقصات نظيفة وأقمشة مستدامة.",
+    "shopCollection": "تسوق المجموعة",
+    "joinNewsletter": "اشترك في النشرة"
+  },
+  "category": {
+    "tees": "تيشيرتات",
+    "hoodies": "هوديز",
+    "jackets": "سترات",
+    "shoes": "أحذية"
+  },
+  "main": {
+    "bestSellers": "الأكثر مبيعًا",
+    "popularPicks": "الاختيارات الشائعة هذا الموسم"
+  },
+  "newsletter": {
+    "title": "احصل على خصم 10% على طلبك الأول",
+    "subtitle": "اشترك للحصول على وصول مبكر للعروض والمنتجات الجديدة.",
+    "emailPlaceholder": "بريدك الإلكتروني",
+    "subscribe": "اشترك",
+    "thanks": "شكرًا — سنرسل التحديثات!"
+  },
+  "footer": {
+    "tagline": "ملابس مستدامة",
+    "about": "حول",
+    "contact": "اتصل",
+    "terms": "الشروط"
+  }
+}

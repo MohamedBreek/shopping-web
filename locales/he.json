@@ -1,0 +1,77 @@
+{
+  "brand": "חנות מודרנית",
+  "searchPlaceholder": "חפש מוצרים",
+  "cart": {
+    "title": "העגלה שלך",
+    "empty": "העגלה ריקה.",
+    "close": "סגור",
+    "remove": "הסר",
+    "subtotal": "סכום ביניים",
+    "checkout": "לתשלום",
+    "clear": "נקה",
+    "decreaseQty": "הפחת כמות",
+    "increaseQty": "הגדל כמות"
+  },
+  "product": {
+    "add": "הוסף",
+    "adding": "מוסיף…",
+    "addToCart": "הוסף לעגלה",
+    "size": "מידה"
+  },
+  "checkout": {
+    "title": "תשלום",
+    "yourItems": "הפריטים שלך",
+    "paymentMethod": "שיטת תשלום",
+    "stripe": "כרטיס אשראי / חיוב (Stripe)",
+    "paypal": "PayPal",
+    "cod": "תשלום במשלוח (מזומן בעת המסירה)",
+    "payWithCard": "שלם בכרטיס",
+    "processing": "מעבד…",
+    "placing": "מיצר את ההזמנה…",
+    "stripeError": "שגיאה ב-Stripe",
+    "stripeFailed": "נכשל תשלום ב-Stripe",
+    "orderFailed": "כשל ביצירת ההזמנה",
+    "paypalFailed": "כשל בתשלום PayPal",
+    "orderRegistrationFailed": "כשל ברישום ההזמנה"
+  },
+  "orderSuccess": {
+    "thankYou": "תודה על הזמנתך",
+    "received": "הזמנתך התקבלה.",
+    "continueShopping": "המשך לקניות"
+  },
+  "language": {
+    "label": "שפה",
+    "arabic": "ערבית",
+    "hebrew": "עברית"
+  }
+  ,
+  "hero": {
+    "title": "מבצעי עונה חדשים",
+    "subtitle": "שדרג את הארון שלך עם קווי עיצוב נקיים ובדים ברי-קיימא.",
+    "shopCollection": "קנה את הקולקציה",
+    "joinNewsletter": "הצטרף לניוזלטר"
+  },
+  "category": {
+    "tees": "טי-שירטים",
+    "hoodies": "קפוצ'ונים",
+    "jackets": "ז'קטים",
+    "shoes": "נעליים"
+  },
+  "main": {
+    "bestSellers": "המוכרים ביותר",
+    "popularPicks": "הבחירות הפופולריות העונה"
+  },
+  "newsletter": {
+    "title": "קבל 10% הנחה על ההזמנה הראשונה שלך",
+    "subtitle": "הרשם לגישה מוקדמת למבצעים ומוצרים חדשים.",
+    "emailPlaceholder": "האימייל שלך",
+    "subscribe": "הירשם",
+    "thanks": "תודה — נשלח עדכונים!"
+  },
+  "footer": {
+    "tagline": "ביגוד בר-קיימא",
+    "about": "אודות",
+    "contact": "צור קשר",
+    "terms": "תנאים"
+  }
+}

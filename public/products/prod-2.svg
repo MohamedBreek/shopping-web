@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="80" y="80" width="1040" height="640" rx="24" fill="#111827" opacity="0.06"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#111827">
+    <rect x="180" y="160" width="840" height="480" rx="12" fill="#dbeafe"/>
+    <text x="600" y="420" font-size="56" text-anchor="middle" fill="#1e3a8a">Headphones</text>
+  </g>
+</svg>

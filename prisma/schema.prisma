@@ -1,0 +1,19 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Order {
+  id              Int      @id @default(autoincrement())
+  externalId      String?  @unique
+  itemsJson       String   @map("items")
+  total           Float
+  paymentMethod   String
+  providerResponse String? 
+  status          String   @default("pending")
+  createdAt       DateTime @default(now())
+}
